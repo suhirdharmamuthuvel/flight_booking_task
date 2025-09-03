@@ -1,0 +1,28 @@
+.app_form{
+      margin-left: 360px;
+      margin-right: 300px;
+     
+}
+body{
+    background-image: url('indigo.png');
+}
+.app_form{
+    background-color:#ffffff8c;
+     border-style: solid;
+}
+
+.btn{
+    text-align: center;
+    margin-left: 115px;
+}
+.bold{
+   font-weight: bolder;
+}
+input:focus,
+select:focus,
+textarea:focus{
+    border-color: rgba(184, 54, 22, 0.5);
+    box-shadow: 0 0 8px rgba(128, 128, 128, 0.671);
+    border: none;
+    
+} 

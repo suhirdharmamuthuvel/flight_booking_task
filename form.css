@@ -1,0 +1,31 @@
+.jaya{
+      margin-left: 360px;
+      margin-right: 300px;
+      border-color: black;
+}
+.form{
+    
+    padding-left: 100px;
+}
+.btn{
+    text-align: center;
+    margin-left: 200px;
+}
+body{
+    background-image: url('indigo.png');
+}
+.app_form{
+    background-color:#ffffff8c;
+    border-style: solid;
+}
+.bold{
+   font-weight: bolder;
+}
+input:focus,
+select:focus,
+textarea:focus{
+    border-color: rgba(184, 54, 22, 0.5);
+    box-shadow: 0 0 8px rgba(128, 128, 128, 0.671);
+    border: none;
+    
+} 
